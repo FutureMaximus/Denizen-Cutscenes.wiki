@@ -1,1 +1,1 @@
-# Things to know before starting
+TODO: Implement gif of a cutscene
