@@ -1,1 +1,1 @@
-Welcome to the Denizen-Cutscenes wiki!
+# Things to know before starting
