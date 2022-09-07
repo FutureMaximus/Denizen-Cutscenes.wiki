@@ -7,3 +7,5 @@ Extract the assets of DCutscenesRP and put them in your resource pack or use tha
 Download Denizen Models https://github.com/mcmonkeyprojects/DenizenModels
 
 Download Denizen Player Models https://github.com/FutureMaximus/Denizen-Player-Models
+
+Once done zip your resource pack and do /ex reload.
