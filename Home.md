@@ -1,1 +1,1 @@
-Welcome to the Denizen-Cutscenes wiki!
+Welcome to the Denizen Cutscenes wiki!
